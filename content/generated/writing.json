@@ -2,6 +2,38 @@
   "version": 1,
   "items": [
     {
+      "id": "qiita:7605c9767524a6894dc4",
+      "source": "qiita",
+      "title": "チームに委ねたい。でも、型も作りたい",
+      "url": "https://qiita.com/koukibuu3/items/7605c9767524a6894dc4",
+      "publishedAt": "2026-12-04T22:15:58+09:00",
+      "updatedAt": "2026-12-04T22:15:58+09:00"
+    },
+    {
+      "id": "qiita:b99aca106caaab2105da",
+      "source": "qiita",
+      "title": "頑張り続けることを前提にしたくない",
+      "url": "https://qiita.com/koukibuu3/items/b99aca106caaab2105da",
+      "publishedAt": "2026-12-03T22:37:51+09:00",
+      "updatedAt": "2026-12-04T20:10:15+09:00"
+    },
+    {
+      "id": "qiita:35b1a8a6bcc60f991b92",
+      "source": "qiita",
+      "title": "今でもスクラムマスターがKPTを書くべきか迷う",
+      "url": "https://qiita.com/koukibuu3/items/35b1a8a6bcc60f991b92",
+      "publishedAt": "2026-12-02T22:15:03+09:00",
+      "updatedAt": "2026-12-02T22:15:03+09:00"
+    },
+    {
+      "id": "qiita:6efd2805c28949a13ad6",
+      "source": "qiita",
+      "title": "スクラムマスターとして考えている25のこと",
+      "url": "https://qiita.com/koukibuu3/items/6efd2805c28949a13ad6",
+      "publishedAt": "2026-12-01T23:54:46+09:00",
+      "updatedAt": "2026-12-02T00:01:50+09:00"
+    },
+    {
       "id": "zenn:dcb3335e8acad4",
       "source": "zenn",
       "title": "スクラムイベント、毎回ゼロから準備する必要ある？",
